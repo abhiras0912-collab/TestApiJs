@@ -1,0 +1,29 @@
+{
+  "name": "api-fetch-test",
+  "version": "1.0.0",
+  "description": "Minimal JS project to automate API testing using fetch",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest",
+    "test:demo": "jest --reporters=default --reporters=jest-html-reporter"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "jest-html-reporter": "^3.4.0"
+  },
+  "dependencies": {
+    "cross-fetch": "^3.1.5"
+  }
+
+  ,
+  "jestHtmlReporter": {
+    "pageTitle": "API Test Demo Report",
+    "outputPath": "test-report.html",
+    "includeFailureMsg": true,
+    "includeConsoleLog": true
+  }
+}
